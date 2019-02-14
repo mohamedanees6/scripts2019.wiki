@@ -14,3 +14,6 @@ WARNING: Run `fuckthepull` always if you have done `safepull` before.
 
 Script behind, [here](https://github.com/mohamedanees6/scripts2019/commit/216ab2ed39b9b0694ecc08064d5afe4bd24c1b3c)
 
+****
+தமிழனின் படைப்பு, ಕರ್ನಾಟಕದಿಂದ! 💙💙
+
