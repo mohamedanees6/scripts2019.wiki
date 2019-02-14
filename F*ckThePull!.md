@@ -12,5 +12,5 @@ If in case you are f*cked up, go ahead and type in `fuckthepull` in your termina
 
 WARNING: Run `fuckthepull` always if you have done `safepull` before.
 
-Code[here](https://github.com/mohamedanees6/scripts2019/commit/216ab2ed39b9b0694ecc08064d5afe4bd24c1b3c)
+Script behind, [here](https://github.com/mohamedanees6/scripts2019/commit/216ab2ed39b9b0694ecc08064d5afe4bd24c1b3c)
 
