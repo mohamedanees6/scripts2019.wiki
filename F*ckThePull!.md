@@ -1,5 +1,3 @@
-F*ck the Pull!
-
 Reached office and took a pull which is f*cked up by some bad commit and breaks your local code?
 
 This is to rescue.
