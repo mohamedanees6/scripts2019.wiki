@@ -1,0 +1,1 @@
+Type in `./killmytomcat.sh` to kill the running tomcat process.
